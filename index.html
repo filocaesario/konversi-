@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konversi Mata Uang (Auto + Swap)</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container mt-5">
+        <h2 class="text-center mb-4">Konversi Mata Uang</h2>
+
+        <div class="card p-4 shadow-lg">
+            <div class="mb-3">
+                <label for="amount" class="form-label">Jumlah Uang:</label>
+                <input type="number" class="form-control" id="amount" placeholder="Masukkan Jumlah">
+            </div>
+
+            <div class="row mb-3">
+                <div class="col-md-5">
+                    <label for="fromCurrency" class="form-label">Dari:</label>
+                    <select id="fromCurrency" class="form-select">
+                        <option value="IDR">IDR</option>
+                        <option value="USD">USD</option>
+                        <option value="EUR">EUR</option>
+                    </select>
+                </div>
+
+                <div class="col-md-2 d-flex align-items-end justify-content-center">
+                    <button id="swapBtn" class="btn btn-primary mt-2">Tukar</button>
+                </div>
+
+                <div class="col-md-5">
+                    <label for="toCurrency" class="form-label">Ke:</label>
+                    <select id="toCurrency" class="form-select">
+                        <option value="USD">USD</option>
+                        <option value="IDR">IDR</option>
+                        <option value="EUR">EUR</option>
+                    </select>
+                </div>
+            </div>
+            <div class="alert alert-info mt-3" id="result" role="alert">
+                Hasil konversi akan muncul di sini.
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
